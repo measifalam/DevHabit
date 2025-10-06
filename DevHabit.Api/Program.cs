@@ -32,7 +32,7 @@ builder.Logging.AddOpenTelemetry(options =>
 }
 );
 
-
+//master updated
 
 var app = builder.Build();
 
